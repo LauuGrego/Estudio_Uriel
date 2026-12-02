@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ponce Estudio Juridico">
+  <rect width="64" height="64" rx="14" fill="#0B0B0B"/>
+  <rect x="3" y="3" width="58" height="58" rx="11" fill="#1F1F1F" stroke="#D4AF37" stroke-width="2"/>
+  <path d="M22 17h14c6.6 0 11 4.1 11 10.2 0 6.2-4.4 10.3-11 10.3h-8V47h-6V17zm6 5.3v9.9h7.6c3.4 0 5.4-1.8 5.4-5 0-3.1-2-4.9-5.4-4.9H28z" fill="#D4AF37"/>
+</svg>
