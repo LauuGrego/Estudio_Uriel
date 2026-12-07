@@ -203,7 +203,7 @@
       </a>
 
       <nav aria-label="Navegación principal"
-        class="hidden lg:flex items-center gap-7 text-sm font-medium text-on-surface-muted">
+        class="hidden md:flex items-center gap-7 text-sm font-medium text-on-surface-muted">
         <a href="#consultas"
           class="hover:text-primary transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary rounded-sm">Consultas
           frecuentes</a>
@@ -214,20 +214,6 @@
           class="hover:text-primary transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary rounded-sm">Código
           QR</a>
       </nav>
-
-      <div class="flex items-center gap-2.5">
-        <a href="tel:+5493445456013" data-phone-link data-track="header_call"
-          class="inline-flex items-center gap-2 px-3.5 py-2 rounded-md bg-surface-container border border-outline-gold text-on-surface text-xs sm:text-sm font-medium hover:border-primary hover:bg-surface-elevated transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-          aria-label="Llamar por teléfono al estudio">
-          <svg class="w-4 h-4 text-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path
-              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-          </svg>
-          <span class="hidden sm:inline" data-bind="phoneDisplay">(03445) 45-6013</span>
-          <span class="sm:hidden">Llamar</span>
-        </a>
-      </div>
     </div>
   </header>
 
@@ -257,13 +243,19 @@
             forma directa.
           </p>
 
-          <div
-            class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 pt-4 border-t border-outline w-full max-w-lg">
-            <span class="font-semibold text-base text-primary" data-bind="lawyerCredential">Dr. Uriel Ponce |
-              Abogado</span>
-            <span class="hidden sm:inline text-gris-suave" aria-hidden="true">·</span>
-            <span class="text-sm text-on-surface-muted" data-bind="specialty">Especialista en Derecho Laboral y Riesgos
-              del Trabajo (ART)</span>
+          <div class="flex flex-col gap-3.5 pt-4 border-t border-outline w-full">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-semibold text-base text-primary" data-bind="lawyerCredential">Dr. Uriel Ponce |
+                Abogado</span>
+              <span class="text-sm sm:text-base font-medium text-on-surface-muted sm:whitespace-nowrap"
+                data-bind="specialty">Especialista en Derecho Laboral y Riesgos del Trabajo (ART)</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-semibold text-base text-primary" data-bind="agustinaCredential">Dra. Agustina |
+                Abogada</span>
+              <span class="text-sm sm:text-base font-medium text-on-surface-muted sm:whitespace-nowrap"
+                data-bind="agustinaSpecialty">Derecho Civil, Familia, Sucesiones y otras áreas</span>
+            </div>
           </div>
         </div>
 
@@ -308,7 +300,8 @@
                     <path d="M12 16h.01" />
                   </svg>
                 </span>
-                <span class="text-xs font-medium uppercase tracking-wider text-primary">Accidente de trabajo /
+                <span class="text-sm sm:text-base font-semibold uppercase tracking-wide text-primary">Accidente de
+                  trabajo /
                   ART</span>
               </div>
               <span
@@ -360,7 +353,8 @@
                     <path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27" />
                   </svg>
                 </span>
-                <span class="text-xs font-medium uppercase tracking-wider text-primary">Enfermedad profesional</span>
+                <span class="text-sm sm:text-base font-semibold uppercase tracking-wide text-primary">Enfermedad
+                  profesional</span>
               </div>
               <span
                 class="inline-flex items-center justify-center text-primary transition-transform duration-250 ease-card group-hover:translate-x-1 group-hover:-translate-y-1 shrink-0"
@@ -410,7 +404,8 @@
                     <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
                   </svg>
                 </span>
-                <span class="text-xs font-medium uppercase tracking-wider text-primary">Despido / Indemnización</span>
+                <span class="text-sm sm:text-base font-semibold uppercase tracking-wide text-primary">Despido /
+                  Indemnización</span>
               </div>
               <span
                 class="inline-flex items-center justify-center text-primary transition-transform duration-250 ease-card group-hover:translate-x-1 group-hover:-translate-y-1 shrink-0"
@@ -447,51 +442,62 @@
         </article>
 
         <article class="flex">
-          <a href="#consultas" data-wa-case="general" data-track="card_general"
-            class="group w-full flex flex-col justify-between gap-6 bg-surface-container border border-outline rounded-lg p-6 sm:p-7 shadow-lg transition-all duration-250 ease-card hover:-translate-y-0.5 hover:border-secondary hover:bg-surface-elevated focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <div
+            class="w-full flex flex-col justify-between gap-5 bg-surface-container border border-outline rounded-lg p-6 sm:p-7 shadow-lg transition-colors duration-250 ease-card hover:border-secondary">
             <div class="flex items-start justify-between gap-4">
               <div class="flex items-center gap-3">
                 <span
-                  class="inline-flex items-center justify-center w-12 h-12 rounded-md bg-surface border border-outline-gold text-primary transition-transform duration-250 ease-card group-hover:translate-x-0.5 shrink-0"
+                  class="inline-flex items-center justify-center w-12 h-12 rounded-md bg-surface border border-outline-gold text-primary shrink-0"
                   aria-hidden="true">
                   <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
                     stroke-linecap="round" stroke-linejoin="round">
                     <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
                   </svg>
                 </span>
-                <span class="text-xs font-medium uppercase tracking-wider text-primary">Otra consulta laboral</span>
+                <span class="text-sm sm:text-base font-semibold uppercase tracking-wide text-primary">Consultas
+                  generales</span>
               </div>
-              <span
-                class="inline-flex items-center justify-center text-primary transition-transform duration-250 ease-card group-hover:translate-x-1 group-hover:-translate-y-1 shrink-0"
-                aria-hidden="true">
-                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M7 17L17 7" />
-                  <path d="M7 7h10v10" />
-                </svg>
-              </span>
             </div>
 
-            <div class="flex flex-col gap-2">
+            <div class="flex flex-col gap-3">
               <h3 class="font-headline font-semibold text-xl text-on-surface">
-                ¿Querés asesorarte sobre tus derechos antes de decidir?
+                ¿Sobre qué tema necesitás asesoramiento?
               </h3>
-              <p class="text-sm sm:text-base text-on-surface-muted leading-relaxed">
-                Consultanos antes de enviar un telegrama, responder una sanción o firmar un acuerdo laboral.
-              </p>
+
+              <div role="radiogroup" aria-label="Tipo de consulta general"
+                class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                <button type="button" id="filter-laboral" role="radio" aria-checked="true" data-consult-type="laboral"
+                  class="px-3.5 py-2.5 rounded-md text-sm font-semibold border transition-colors duration-200 text-left bg-primary text-on-primary border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                  Cuestión laboral
+                </button>
+                <button type="button" id="filter-otras" role="radio" aria-checked="false" data-consult-type="otras"
+                  class="px-3.5 py-2.5 rounded-md text-sm font-semibold border transition-colors duration-200 text-left bg-surface text-on-surface border-outline hover:border-primary/70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                  Otras consultas (no laborales)
+                </button>
+              </div>
+
+              <div id="general-panel-laboral" class="text-sm sm:text-base text-on-surface-muted leading-relaxed">
+                Asesoramiento previo antes de enviar un telegrama, responder una sanción o firmar un acuerdo laboral.
+              </div>
+
+              <div id="general-panel-otras" class="hidden text-sm sm:text-base text-on-surface-muted leading-relaxed"
+                data-bind="agustinaRole">
+                Asesoramiento integral para consultas no laborales (Civil, Familia, Sucesiones y otras áreas del
+                derecho).
+              </div>
             </div>
 
-            <div class="pt-2 flex items-center justify-between border-t border-outline/80">
-              <span
-                class="inline-flex items-center gap-2 text-sm font-semibold text-whatsapp group-hover:text-whatsapp-hover transition-colors">
-                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"
+            <div class="pt-3 border-t border-outline/80">
+              <a id="general-wa-cta" href="#consultas" data-wa-case="general" data-track="card_general_laboral"
+                class="w-full inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsapp-hover text-on-whatsapp font-semibold text-sm sm:text-base px-4 py-3 rounded-md transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-whatsapp">
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
                 </svg>
-                <span>Realizar consulta laboral</span>
-              </span>
+                <span>Consultar por WhatsApp</span>
+              </a>
             </div>
-          </a>
+          </div>
         </article>
       </div>
     </section>
@@ -581,28 +587,40 @@
                 </svg>
               </span>
               <dd class="flex flex-col">
-                <span class="font-medium text-base text-on-surface" data-bind="address">Yrigoyen 460, Basavilbaso ·
+                <span class="font-medium text-base text-on-surface" data-bind="address">Hipólito Yrigoyen 464,
+                  Basavilbaso ·
                   Entre Ríos</span>
                 <span class="text-sm text-on-surface-muted" data-bind="provinceCoverage">Cobertura laboral y ART</span>
               </dd>
             </div>
 
             <div class="flex items-start gap-3.5">
-              <dt class="sr-only">Teléfono y WhatsApp</dt>
+              <dt class="sr-only">Canales de WhatsApp del estudio</dt>
               <span class="mt-0.5 text-primary shrink-0" aria-hidden="true">
                 <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                   stroke-linecap="round" stroke-linejoin="round">
-                  <path
-                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
                 </svg>
               </span>
-              <dd class="flex flex-col">
-                <a href="tel:+5493445456013" data-phone-link data-track="contact_phone"
-                  class="font-medium text-base text-on-surface tabular-nums hover:text-primary transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary rounded-sm w-fit"
-                  data-bind="phoneDisplay">
-                  (03445) 45-6013
-                </a>
-                <span class="text-sm text-on-surface-muted">Línea directa y consultas por WhatsApp</span>
+              <dd class="flex flex-col gap-3">
+                <div class="flex flex-col">
+                  <a href="#consultas" data-wa-case="general" data-track="contact_whatsapp_uriel"
+                    class="font-medium text-base text-on-surface tabular-nums hover:text-primary transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary rounded-sm w-fit"
+                    data-bind="phoneDisplay">
+                    (03445) 45-6013
+                  </a>
+                  <span class="text-sm text-on-surface-muted"><span data-bind="lawyerName">Dr. Uriel Ponce</span> ·
+                    Derecho Laboral y ART</span>
+                </div>
+                <div class="flex flex-col">
+                  <a href="#consultas" data-wa-agustina data-track="contact_whatsapp_agustina"
+                    class="font-medium text-base text-on-surface tabular-nums hover:text-primary transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary rounded-sm w-fit"
+                    data-bind="agustinaPhoneDisplay">
+                    (03445) XX-XXXX
+                  </a>
+                  <span class="text-sm text-on-surface-muted"><span data-bind="agustinaName">Dra. Agustina</span> ·
+                    Otras consultas legales</span>
+                </div>
               </dd>
             </div>
 
@@ -633,7 +651,7 @@
               <span>Consultar por WhatsApp</span>
             </a>
 
-            <a href="https://maps.app.goo.gl/Gop9cxynbhA6BU7Z6" target="_blank" rel="noopener noreferrer" data-maps-link
+            <a href="https://maps.app.goo.gl/QD7TrW2JPHSjMPbF8" target="_blank" rel="noopener noreferrer" data-maps-link
               data-track="open_google_maps"
               class="inline-flex items-center justify-center gap-2.5 bg-surface-container hover:bg-surface-elevated text-primary border border-primary/60 hover:border-primary font-semibold text-base px-6 py-3.5 rounded-md transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
               <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -648,8 +666,8 @@
         <div class="lg:col-span-6 flex flex-col gap-6 w-full">
           <div class="relative rounded-lg overflow-hidden border border-outline bg-surface-container shadow-lg">
             <iframe id="google-maps-embed"
-              src="https://www.google.com/maps?q=Yrigoyen+460,+Basavilbaso,+Entre+Rios&amp;ll=-32.3749054,-58.8835679&amp;z=16&amp;hl=es&amp;output=embed"
-              title="Mapa de ubicación del Estudio Jurídico Dr. Uriel Ponce en Yrigoyen 460, Basavilbaso, Entre Ríos"
+              src="https://www.google.com/maps?q=Hipolito+Yrigoyen+464,+Basavilbaso,+Entre+Rios&amp;ll=-32.3749054,-58.8835679&amp;z=16&amp;hl=es&amp;output=embed"
+              title="Mapa de ubicación del Estudio Jurídico Dr. Uriel Ponce en Hipólito Yrigoyen 464, Basavilbaso, Entre Ríos"
               loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
               class="w-full aspect-video min-h-[280px] sm:min-h-[320px] border-0 block"></iframe>
           </div>
@@ -672,7 +690,8 @@
                 <span class="text-xs font-medium uppercase tracking-wider text-primary">Acceso rápido móvil</span>
                 <h3 class="font-headline font-semibold text-lg text-on-surface">Código QR de WhatsApp directo</h3>
                 <p class="text-sm text-on-surface-muted">
-                  Escaneá con la cámara del celular o descargá la tarjeta QR para compartir el contacto del estudio.
+                  Escaneá con la cámara del celular para abrir WhatsApp con preguntas iniciales listas para completar, o
+                  descargá la tarjeta QR.
                 </p>
               </div>
 
@@ -721,8 +740,9 @@
             <span class="font-headline font-semibold text-base text-on-surface" data-bind="firmLegalTitle">PONCE ESTUDIO
               JURÍDICO</span>
             <p class="text-sm text-on-surface-muted leading-relaxed" data-bind="footerBio">
-              Dr. Uriel Ponce, abogado matriculado en la provincia de Entre Ríos, dedicado exclusivamente a la defensa
-              del trabajador en reclamos laborales, accidentes de trabajo y trámites ante Comisiones Médicas y ART.
+              Estudio jurídico integrado por el Dr. Uriel Ponce y la Dra. Agustina, abogados matriculados en la
+              provincia de Entre Ríos, dedicados a la defensa en Derecho Laboral, Riesgos del Trabajo (ART) y
+              asesoramiento legal integral.
             </p>
           </div>
         </div>
@@ -742,6 +762,22 @@
         </p>
         <p class="shrink-0">© <span id="current-year">2026</span> <span data-bind="firmName">Estudio Jurídico Ponce
             &amp; Asoc.</span></p>
+      </div>
+
+      <div class="pt-4 border-t border-outline/60 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-on-surface-muted">
+        <p>
+          Desarrollo web por
+          <a href="https://laugregoportfolio.netlify.app/" target="_blank" rel="noopener noreferrer"
+            data-track="developer_portfolio"
+            class="text-on-surface hover:text-primary underline decoration-outline-gold underline-offset-4 transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary rounded-sm">
+            Lautaro Gregoraschuk Schmidt
+          </a>
+        </p>
+        <a href="https://laugregoportfolio.netlify.app/" target="_blank" rel="noopener noreferrer"
+          data-track="developer_portfolio_link"
+          class="text-primary hover:text-secondary font-medium transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary rounded-sm">
+          Ver portfolio
+        </a>
       </div>
     </div>
   </footer>
@@ -781,34 +817,42 @@
       registration: "Matrícula Provincial Entre Ríos (C.A.E.R.)",
       city: "Basavilbaso",
       province: "Entre Ríos, Argentina",
-      address: "Yrigoyen 460, Basavilbaso · Entre Ríos",
+      address: "Hipólito Yrigoyen 464, Basavilbaso · Entre Ríos",
       schedule: "Lunes a viernes de 8:00 a 18:00 hs",
       phoneDisplay: "(03445) 45-6013",
       phoneRaw: "5493445456013",
       googleMapsUrl: "https://maps.app.goo.gl/Gop9cxynbhA6BU7Z6",
-      googleMapsEmbedUrl: "https://www.google.com/maps?q=Yrigoyen+460,+Basavilbaso,+Entre+Rios&ll=-32.3749054,-58.8835679&z=16&hl=es&output=embed",
+      googleMapsEmbedUrl: "https://www.google.com/maps?q=Hipolito+Yrigoyen+464,+Basavilbaso,+Entre+Rios&ll=-32.3749054,-58.8835679&z=16&hl=es&output=embed",
+      agustina: {
+        name: "Dra. Agustina",
+        specialty: "Derecho Civil, Familia, Sucesiones y otras áreas",
+        role: "Asesoramiento integral para consultas no laborales (Civil, Familia, Sucesiones y otras áreas del derecho).",
+        phoneDisplay: "(03445) XX-XXXX",
+        phoneRaw: "5493445XXXXXX",
+        message: "Hola Dra. Agustina, me comunico desde la web del estudio para realizar una consulta legal (no laboral)."
+      },
       messages: {
         accident: "Hola Dr. Ponce, me comunico porque sufrí un accidente laboral y necesito asesoramiento con la ART.",
         disease: "Hola Dr. Ponce, quería consultar por una enfermedad laboral o secuela de mi trabajo.",
         layoff: "Hola Dr. Ponce, me despidieron y necesito asesoramiento para calcular mi indemnización.",
-        general: "Hola Dr. Ponce, quisiera hacerle una consulta legal sobre mi situación laboral."
+        general: "Hola Dr. Ponce, quisiera hacerle una consulta legal sobre mi situación laboral.",
+        qrInitial: "Hola Dr. Ponce, quiero hacer una consulta:\n\n*Motivo (Accidente/ART, Despido o Enfermedad)*:\n\n*Localidad:* \n\n*Detalle:* "
       }
     };
 
     // Utilidades de contacto
-    function resolveNormalizedPhone() {
-      const digitsOnly = String(CONFIG.phoneRaw || "").replace(/\D/g, "");
-      return digitsOnly.length >= 10 ? digitsOnly : String(CONFIG.phoneRaw || "").trim();
+    function normalizePhone(rawPhone) {
+      const digitsOnly = String(rawPhone || "").replace(/\D/g, "");
+      return digitsOnly.length >= 10 ? digitsOnly : String(rawPhone || "").trim();
+    }
+
+    function buildWhatsAppUrlForPhone(rawPhone, message) {
+      return "https://wa.me/" + encodeURIComponent(normalizePhone(rawPhone)) + "?text=" + encodeURIComponent(message);
     }
 
     function buildWhatsAppUrl(caseKey) {
       const message = CONFIG.messages[caseKey] || CONFIG.messages.general;
-      const phone = resolveNormalizedPhone();
-      return "https://wa.me/" + encodeURIComponent(phone) + "?text=" + encodeURIComponent(message);
-    }
-
-    function buildTelUrl() {
-      return "tel:+" + resolveNormalizedPhone();
+      return buildWhatsAppUrlForPhone(CONFIG.phoneRaw, message);
     }
 
     // Analitica liviana
@@ -833,28 +877,37 @@
       const bytes = Array.from(new TextEncoder().encode(text));
       const versions = [
         null,
-        [26, 7, []],
-        [44, 10, [6, 18]],
-        [70, 15, [6, 22]],
-        [100, 20, [6, 26]],
-        [134, 26, [6, 30]]
+        [26, 7, 1, []],
+        [44, 10, 1, [6, 18]],
+        [70, 15, 1, [6, 22]],
+        [100, 20, 1, [6, 26]],
+        [134, 26, 1, [6, 30]],
+        [172, 18, 2, [6, 34]],
+        [196, 20, 2, [6, 22, 38]],
+        [242, 24, 2, [6, 24, 42]],
+        [292, 30, 2, [6, 26, 46]],
+        [346, 18, 4, [6, 28, 50]]
       ];
 
       let ver = 1;
-      while (ver <= 5 && versions[ver][0] - versions[ver][1] < bytes.length + 2) {
+      while (ver <= 10) {
+        const [totalCw, ecCw, blocks] = versions[ver];
+        const dataCap = totalCw - ecCw * blocks;
+        const lenBits = ver <= 9 ? 8 : 16;
+        if (Math.ceil((4 + lenBits + bytes.length * 8) / 8) <= dataCap) break;
         ver++;
       }
-      if (ver > 5) throw new Error("Longitud excesiva para QR");
+      if (ver > 10) throw new Error("Longitud excesiva para QR");
 
-      const [totalCw, ecCw, align] = versions[ver];
-      const dataCwCount = totalCw - ecCw;
+      const [totalCw, ecCw, blocks, align] = versions[ver];
+      const dataCwCount = totalCw - ecCw * blocks;
       const bits = [];
       const pushBits = (val, len) => {
         for (let i = len - 1; i >= 0; i--) bits.push((val >>> i) & 1);
       };
 
       pushBits(4, 4);
-      pushBits(bytes.length, 8);
+      pushBits(bytes.length, ver <= 9 ? 8 : 16);
       for (const b of bytes) pushBits(b, 8);
       pushBits(0, Math.min(4, dataCwCount * 8 - bits.length));
       while (bits.length & 7) bits.push(0);
@@ -889,14 +942,39 @@
         gen = next;
       }
 
-      const rem = new Uint8Array(ecCw);
-      for (const byte of dataCw) {
-        const factor = byte ^ rem[0];
-        rem.copyWithin(0, 1);
-        rem[ecCw - 1] = 0;
-        for (let j = 0; j < ecCw; j++) rem[j] ^= gfMul(gen[j + 1], factor);
+      const rsEncode = (blk) => {
+        const rem = new Uint8Array(ecCw);
+        for (const byte of blk) {
+          const factor = byte ^ rem[0];
+          rem.copyWithin(0, 1);
+          rem[ecCw - 1] = 0;
+          for (let j = 0; j < ecCw; j++) rem[j] ^= gfMul(gen[j + 1], factor);
+        }
+        return Array.from(rem);
+      };
+
+      const dataBlocks = [];
+      const ecBlocks = [];
+      const shortLen = Math.floor(dataCwCount / blocks);
+      const numShort = blocks - (dataCwCount % blocks);
+      for (let b = 0, offset = 0; b < blocks; b++) {
+        const len = shortLen + (b < numShort ? 0 : 1);
+        const blk = dataCw.slice(offset, offset + len);
+        offset += len;
+        dataBlocks.push(blk);
+        ecBlocks.push(rsEncode(blk));
       }
-      const finalCw = dataCw.concat(Array.from(rem));
+
+      const finalCw = [];
+      const maxDataLen = shortLen + (numShort < blocks ? 1 : 0);
+      for (let i = 0; i < maxDataLen; i++) {
+        for (let b = 0; b < blocks; b++) {
+          if (i < dataBlocks[b].length) finalCw.push(dataBlocks[b][i]);
+        }
+      }
+      for (let i = 0; i < ecCw; i++) {
+        for (let b = 0; b < blocks; b++) finalCw.push(ecBlocks[b][i]);
+      }
 
       const size = ver * 4 + 17;
       const grid = Array.from({ length: size }, () => new Uint8Array(size));
@@ -927,11 +1005,13 @@
         setFunc(i, 6, (i & 1) === 0);
       }
 
-      if (align.length) {
-        const ar = align[1], ac = align[1];
-        for (let dr = -2; dr <= 2; dr++) {
-          for (let dc = -2; dc <= 2; dc++) {
-            setFunc(ar + dr, ac + dc, Math.max(Math.abs(dr), Math.abs(dc)) !== 1);
+      for (const r of align) {
+        for (const c of align) {
+          if ((r <= 8 && c <= 8) || (r <= 8 && c >= size - 8) || (r >= size - 8 && c <= 8)) continue;
+          for (let dr = -2; dr <= 2; dr++) {
+            for (let dc = -2; dc <= 2; dc++) {
+              setFunc(r + dr, c + dc, Math.max(Math.abs(dr), Math.abs(dc)) !== 1);
+            }
           }
         }
       }
@@ -947,6 +1027,18 @@
         isFunc[size - 1 - i][8] = 1;
       }
       setFunc(size - 8, 8, 1);
+
+      if (ver >= 7) {
+        let remV = ver;
+        for (let i = 0; i < 12; i++) remV = (remV << 1) ^ ((remV >>> 11) * 0x1f25);
+        const vBits = (ver << 12) | remV;
+        for (let i = 0; i < 18; i++) {
+          const bit = (vBits >>> i) & 1;
+          const a = size - 11 + (i % 3), b = Math.floor(i / 3);
+          setFunc(a, b, bit);
+          setFunc(b, a, bit);
+        }
+      }
 
       let bitIdx = 0;
       const totalBits = finalCw.length * 8;
@@ -1014,6 +1106,7 @@
     // Sincronizacion de interfaz e inicializacion
     document.addEventListener("DOMContentLoaded", () => {
       const bindings = {
+        lawyerName: CONFIG.lawyerName,
         lawyerCredential: CONFIG.lawyerName + " | Abogado",
         firmName: CONFIG.firmName,
         specialty: CONFIG.specialty,
@@ -1021,7 +1114,12 @@
         province: CONFIG.province,
         address: CONFIG.address,
         schedule: CONFIG.schedule,
-        phoneDisplay: CONFIG.phoneDisplay
+        phoneDisplay: CONFIG.phoneDisplay,
+        agustinaName: CONFIG.agustina.name,
+        agustinaCredential: CONFIG.agustina.name + " | Abogada",
+        agustinaSpecialty: CONFIG.agustina.specialty,
+        agustinaRole: CONFIG.agustina.role,
+        agustinaPhoneDisplay: CONFIG.agustina.phoneDisplay
       };
 
       document.querySelectorAll("[data-bind]").forEach((el) => {
@@ -1036,11 +1134,6 @@
         yearNode.textContent = String(new Date().getFullYear());
       }
 
-      const telHref = buildTelUrl();
-      document.querySelectorAll("[data-phone-link]").forEach((el) => {
-        el.setAttribute("href", telHref);
-      });
-
       document.querySelectorAll("[data-maps-link]").forEach((el) => {
         el.setAttribute("href", CONFIG.googleMapsUrl);
       });
@@ -1049,6 +1142,51 @@
       if (mapsEmbedNode && CONFIG.googleMapsEmbedUrl) {
         mapsEmbedNode.setAttribute("src", CONFIG.googleMapsEmbedUrl);
       }
+
+      // Filtro de derivacion en consultas generales
+      const filterButtons = document.querySelectorAll("[data-consult-type]");
+      const panelLaboral = document.getElementById("general-panel-laboral");
+      const panelOtras = document.getElementById("general-panel-otras");
+      const generalWaCta = document.getElementById("general-wa-cta");
+
+      function applyGeneralFilter(selectedType) {
+        const isOtras = selectedType === "otras";
+        filterButtons.forEach((btn) => {
+          const active = btn.getAttribute("data-consult-type") === selectedType;
+          btn.setAttribute("aria-checked", active ? "true" : "false");
+          btn.classList.toggle("bg-primary", active);
+          btn.classList.toggle("text-on-primary", active);
+          btn.classList.toggle("border-primary", active);
+          btn.classList.toggle("bg-surface", !active);
+          btn.classList.toggle("text-on-surface", !active);
+          btn.classList.toggle("border-outline", !active);
+        });
+
+        if (panelLaboral && panelOtras) {
+          panelLaboral.classList.toggle("hidden", isOtras);
+          panelOtras.classList.toggle("hidden", !isOtras);
+        }
+
+        if (generalWaCta) {
+          const targetUrl = isOtras
+            ? buildWhatsAppUrlForPhone(CONFIG.agustina.phoneRaw, CONFIG.agustina.message)
+            : buildWhatsAppUrl("general");
+          generalWaCta.setAttribute("href", targetUrl);
+          generalWaCta.setAttribute("data-track", isOtras ? "card_general_agustina" : "card_general_laboral");
+        }
+      }
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          applyGeneralFilter(btn.getAttribute("data-consult-type") || "laboral");
+        });
+      });
+
+      document.querySelectorAll("[data-wa-agustina]").forEach((el) => {
+        el.setAttribute("href", buildWhatsAppUrlForPhone(CONFIG.agustina.phoneRaw, CONFIG.agustina.message));
+        el.setAttribute("target", "_blank");
+        el.setAttribute("rel", "noopener noreferrer");
+      });
 
       let navigationLocked = false;
       document.querySelectorAll("[data-wa-case]").forEach((el) => {
@@ -1083,7 +1221,14 @@
         try {
           const schemaData = JSON.parse(schemaNode.textContent || "{}");
           schemaData.name = CONFIG.firmName + " - " + CONFIG.lawyerName;
-          schemaData.telephone = "+" + resolveNormalizedPhone();
+          schemaData.telephone = "+" + normalizePhone(CONFIG.phoneRaw);
+          schemaData.address = {
+            "@type": "PostalAddress",
+            "streetAddress": "Hipólito Yrigoyen 464",
+            "addressLocality": CONFIG.city,
+            "addressRegion": "Entre Ríos",
+            "addressCountry": "AR"
+          };
           schemaData.hasMap = CONFIG.googleMapsUrl;
           schemaNode.textContent = JSON.stringify(schemaData);
         } catch (error) {
@@ -1111,7 +1256,7 @@
         btnDownload.disabled = true;
 
         try {
-          const qrPayload = "https://wa.me/" + resolveNormalizedPhone();
+          const qrPayload = buildWhatsAppUrl("qrInitial");
           activeQrMatrix = createQrMatrix(qrPayload);
           qrHolder.replaceChildren(createQrSvgElement(activeQrMatrix));
           qrLoading.classList.add("hidden");
