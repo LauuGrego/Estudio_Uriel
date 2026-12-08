@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Ponce Estudio Jurídico | Abogado Laboral, ART y Asesoramiento Legal en Argentina</title>
   <meta name="description"
-    content="Estudio Jurídico Ponce &amp; Asoc. Asesoramiento legal en toda Argentina por WhatsApp: accidentes de trabajo, reclamos ante la ART, enfermedades laborales, despidos, civil y familia.">
+    content="Estudio Jurídico Ponce &amp; Asoc. Asesoramiento legal en toda Argentina por WhatsApp: derecho laboral, accidentes de trabajo (ART), accidentes de tránsito, despidos, reclamos familiares, civiles, contratos y sucesiones.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#0B0B0B">
   <meta name="format-detection" content="telephone=no">
@@ -30,7 +30,8 @@
     content="Defensa de tus derechos laborales en toda Argentina: accidentes de trabajo, ART, enfermedades profesionales, despidos y consultas legales generales.">
   <meta name="twitter:image" content="https://TU-DOMINIO.com.ar/assets/og-cover.jpg">
 
-  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
   <link rel="preload" as="image" href="./assets/hero-estudio.webp" type="image/webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -157,7 +158,7 @@
       "@context": "https://schema.org",
       "@type": "LegalService",
       "name": "Estudio Jurídico Ponce & Asoc.",
-      "description": "Estudio jurídico en Argentina especializado en Derecho Laboral, accidentes de trabajo, reclamos ante la ART, enfermedades profesionales, despidos y asesoramiento legal en Civil, Familia y Sucesiones.",
+      "description": "Estudio jurídico en Argentina especializado en Derecho Laboral, accidentes de trabajo, reclamos ante la ART, accidentes de tránsito, despidos, reclamos familiares, civiles, contratos, sucesiones y demás reclamos judiciales.",
       "url": "https://TU-DOMINIO.com.ar/",
       "image": "https://TU-DOMINIO.com.ar/assets/og-cover.jpg",
       "telephone": "+5493445456013",
@@ -186,7 +187,19 @@
             "Friday"
           ],
           "opens": "08:00",
-          "closes": "18:00"
+          "closes": "12:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "17:00",
+          "closes": "20:00"
         }
       ],
       "areaServed": {
@@ -197,11 +210,14 @@
         "Derecho Laboral",
         "Accidentes de Trabajo",
         "Riesgos del Trabajo ART",
+        "Accidentes de Tránsito",
         "Enfermedades Profesionales",
         "Despidos e Indemnizaciones",
+        "Reclamos Familiares",
         "Derecho Civil",
-        "Derecho de Familia",
-        "Sucesiones"
+        "Contratos",
+        "Sucesiones",
+        "Reclamos Judiciales"
       ],
       "priceRange": "$$"
     }
@@ -219,23 +235,20 @@
 
   <!-- Cabecera institucional -->
   <header class="sticky top-0 z-40 bg-surface/95 backdrop-blur-sm border-b border-outline">
-    <div class="max-w-container mx-auto px-5 sm:px-6 h-16 md:h-20 flex items-center justify-between gap-4">
+    <div class="max-w-container mx-auto px-5 sm:px-6 h-16 md:h-20 flex items-center justify-center md:justify-between gap-4">
       <a href="#inicio"
         class="inline-flex items-center gap-3 rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
-        aria-label="Ponce Estudio Jurídico - Ir al inicio">
-        <span
-          class="inline-flex items-center justify-center w-10 h-10 rounded-sm bg-surface-container border border-outline-gold text-primary shrink-0"
-          aria-hidden="true">
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
-            <path
-              d="M7 4h6.2c3.2 0 5.3 1.9 5.3 4.9 0 3-2.1 5-5.3 5H9.8V20H7V4zm2.8 2.4v5.1h3.2c1.7 0 2.7-.9 2.7-2.6 0-1.6-1-2.5-2.7-2.5H9.8z"
-              fill="currentColor" />
-          </svg>
-        </span>
+        aria-label="Dr. Uriel Ponce y Asociados - Estudio Jurídico - Ir al inicio">
+        <picture class="shrink-0">
+          <source srcset="./assets/logo-isotipo.webp" type="image/webp">
+          <img src="./assets/logo-isotipo.png" alt="Logo Estudio Jurídico Dr. Uriel Ponce y Asociados" width="48"
+            height="48" decoding="async" class="w-11 h-11 md:w-12 md:h-12 object-contain">
+        </picture>
         <span class="flex flex-col leading-tight">
-          <span class="font-headline font-semibold text-base md:text-lg tracking-wider text-on-surface">PONCE</span>
+          <span class="font-headline font-semibold text-sm sm:text-base md:text-lg tracking-wide text-on-surface">Dr.
+            Uriel Ponce &amp; Asociados</span>
           <span class="text-[11px] md:text-xs font-medium uppercase tracking-widest text-primary"
-            data-bind="firmSubtitle">Estudio Jurídico · Entre Ríos</span>
+            data-bind="firmSubtitle">Estudio Jurídico</span>
         </span>
       </a>
 
@@ -284,14 +297,15 @@
             <div class="flex flex-col gap-0.5">
               <span class="font-semibold text-base text-primary" data-bind="lawyerCredential">Dr. Uriel Ponce |
                 Abogado</span>
-              <span class="text-sm sm:text-base font-medium text-on-surface-muted sm:whitespace-nowrap"
-                data-bind="specialty">Especialista en Derecho Laboral y Riesgos del Trabajo (ART)</span>
+              <span class="text-sm sm:text-[15px] font-medium text-on-surface-muted xl:whitespace-nowrap"
+                data-bind="specialty">Derecho Laboral, Riesgos del Trabajo (ART) y Accidentes de Tránsito</span>
             </div>
             <div class="flex flex-col gap-0.5">
-              <span class="font-semibold text-base text-primary" data-bind="agustinaCredential">Dra. Agustina |
+              <span class="font-semibold text-base text-primary" data-bind="agustinaCredential">Dra. Agustina N. Urig |
                 Abogada</span>
-              <span class="text-sm sm:text-base font-medium text-on-surface-muted sm:whitespace-nowrap"
-                data-bind="agustinaSpecialty">Derecho Civil, Familia, Sucesiones y otras áreas</span>
+              <span class="text-sm sm:text-[15px] font-medium text-on-surface-muted xl:whitespace-nowrap"
+                data-bind="agustinaSpecialty">Reclamos familiares, civiles, contratos, sucesiones y demás reclamos
+                judiciales</span>
             </div>
           </div>
         </div>
@@ -519,8 +533,7 @@
 
               <div id="general-panel-otras" class="hidden text-sm sm:text-base text-on-surface-muted leading-relaxed"
                 data-bind="agustinaRole">
-                Asesoramiento integral para consultas no laborales (Civil, Familia, Sucesiones y otras áreas del
-                derecho).
+                Asesoramiento en reclamos familiares, civiles, contratos, sucesiones y demás reclamos judiciales.
               </div>
             </div>
 
@@ -647,16 +660,16 @@
                     (03445) 45-6013
                   </a>
                   <span class="text-sm text-on-surface-muted"><span data-bind="lawyerName">Dr. Uriel Ponce</span> ·
-                    Derecho Laboral y ART</span>
+                    Derecho Laboral, ART y Accidentes de Tránsito</span>
                 </div>
                 <div class="flex flex-col">
                   <a href="#consultas" data-wa-agustina data-track="contact_whatsapp_agustina"
                     class="font-medium text-base text-on-surface tabular-nums hover:text-primary transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary rounded-sm w-fit"
                     data-bind="agustinaPhoneDisplay">
-                    (03445) XX-XXXX
+                    (03445) 55-3045
                   </a>
-                  <span class="text-sm text-on-surface-muted"><span data-bind="agustinaName">Dra. Agustina</span> ·
-                    Otras consultas legales</span>
+                  <span class="text-sm text-on-surface-muted"><span data-bind="agustinaName">Dra. Agustina N. Urig</span> ·
+                    Reclamos familiares, civiles, contratos, sucesiones y demás reclamos judiciales</span>
                 </div>
               </dd>
             </div>
@@ -671,8 +684,8 @@
                 </svg>
               </span>
               <dd class="flex flex-col">
-                <span class="font-medium text-base text-on-surface" data-bind="schedule">Lunes a viernes de 8:00 a 18:00
-                  hs</span>
+                <span class="font-medium text-base text-on-surface" data-bind="schedule">Lunes a viernes de 8:00 a 12:00
+                  y de 17:00 a 20:00 hs</span>
                 <span class="text-sm text-on-surface-muted">Atención presencial con turno previo</span>
               </dd>
             </div>
@@ -763,25 +776,17 @@
   <footer class="bg-surface border-t border-outline">
     <div class="max-w-container mx-auto px-5 sm:px-6 py-10 md:py-12 flex flex-col gap-6">
       <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-        <div class="flex items-start gap-3.5 max-w-xl">
-          <span
-            class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-surface-container border border-outline-gold text-primary shrink-0 mt-0.5"
-            aria-hidden="true">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none">
-              <path
-                d="M7 4h6.2c3.2 0 5.3 1.9 5.3 4.9 0 3-2.1 5-5.3 5H9.8V20H7V4zm2.8 2.4v5.1h3.2c1.7 0 2.7-.9 2.7-2.6 0-1.6-1-2.5-2.7-2.5H9.8z"
-                fill="currentColor" />
-            </svg>
-          </span>
-          <div class="flex flex-col gap-1">
-            <span class="font-headline font-semibold text-base text-on-surface" data-bind="firmLegalTitle">PONCE ESTUDIO
-              JURÍDICO</span>
-            <p class="text-sm text-on-surface-muted leading-relaxed" data-bind="footerBio">
-              Estudio jurídico integrado por el Dr. Uriel Ponce y la Dra. Agustina, abogados matriculados en la
-              provincia de Entre Ríos, dedicados a la defensa en Derecho Laboral, Riesgos del Trabajo (ART) y
-              asesoramiento legal integral.
-            </p>
-          </div>
+        <div class="flex flex-col items-start gap-3 max-w-xl">
+          <picture class="mx-auto md:mx-0">
+            <source srcset="./assets/logo-completo.webp" type="image/webp">
+            <img src="./assets/logo-completo.png" alt="Dr. Uriel Ponce y Asociados - Estudio Jurídico" width="640"
+              height="340" loading="lazy" decoding="async" class="w-52 sm:w-60 h-auto object-contain">
+          </picture>
+          <p class="text-sm text-on-surface-muted leading-relaxed" data-bind="footerBio">
+            Estudio jurídico integrado por el Dr. Uriel Ponce y la Dra. Agustina N. Urig, abogados matriculados en la
+            provincia de Entre Ríos, dedicados a la defensa en Derecho Laboral, Riesgos del Trabajo (ART), Accidentes
+            de Tránsito y asesoramiento legal integral.
+          </p>
         </div>
 
         <div class="flex flex-col md:items-end gap-1 text-sm text-on-surface-muted">
@@ -850,23 +855,23 @@
     const CONFIG = {
       lawyerName: "Dr. Uriel Ponce",
       firmName: "Estudio Jurídico Ponce & Asoc.",
-      specialty: "Especialista en Derecho Laboral y Riesgos del Trabajo (ART)",
+      specialty: "Derecho Laboral, Riesgos del Trabajo (ART) y Accidentes de Tránsito",
       registration: "Matrícula Provincial Entre Ríos (C.A.E.R.)",
       city: "Basavilbaso",
       province: "Entre Ríos, Argentina",
       address: "Hipólito Yrigoyen 464, Basavilbaso · Entre Ríos",
-      schedule: "Lunes a viernes de 8:00 a 18:00 hs",
+      schedule: "Lunes a viernes de 8:00 a 12:00 y de 17:00 a 20:00 hs",
       phoneDisplay: "(03445) 45-6013",
       phoneRaw: "5493445456013",
       googleMapsUrl: "https://maps.app.goo.gl/Gop9cxynbhA6BU7Z6",
       googleMapsEmbedUrl: "https://www.google.com/maps?q=Hipolito+Yrigoyen+464,+Basavilbaso,+Entre+Rios&ll=-32.3749054,-58.8835679&z=16&hl=es&output=embed",
       agustina: {
-        name: "Dra. Agustina",
-        specialty: "Derecho Civil, Familia, Sucesiones y otras áreas",
-        role: "Asesoramiento integral para consultas no laborales (Civil, Familia, Sucesiones y otras áreas del derecho).",
-        phoneDisplay: "(03445) XX-XXXX",
-        phoneRaw: "5493445XXXXXX",
-        message: "Hola Dra. Agustina, me comunico desde la web del estudio para realizar una consulta legal (no laboral)."
+        name: "Dra. Agustina N. Urig",
+        specialty: "Reclamos familiares, civiles, contratos, sucesiones y demás reclamos judiciales",
+        role: "Asesoramiento en reclamos familiares, civiles, contratos, sucesiones y demás reclamos judiciales.",
+        phoneDisplay: "(03445) 55-3045",
+        phoneRaw: "5493445553045",
+        message: "Hola Dra. Agustina N. Urig, me comunico desde la web del estudio para realizar una consulta legal."
       },
       messages: {
         accident: "Hola Dr. Ponce, me comunico porque sufrí un accidente laboral y necesito asesoramiento con la ART.",
